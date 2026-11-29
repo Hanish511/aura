@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-wordmark: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #141413;
+    background-color: #f6f4ef;
+    color-scheme: light;
+  }
+
+  body {
+    background-color: #f6f4ef;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes aura-wave-bar {
+  0%,
+  100% {
+    transform: scaleY(0.32);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+.aura-wave-bar {
+  transform-origin: center;
+  animation: aura-wave-bar 0.72s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aura-wave-bar {
+    animation: none;
+  }
+}

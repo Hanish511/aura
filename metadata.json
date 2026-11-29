@@ -1,0 +1,6 @@
+{
+  "name": "Aura",
+  "description": "Voice-first academic task manager and daily schedule planner for college students in India.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
