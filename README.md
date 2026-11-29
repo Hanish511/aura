@@ -8,7 +8,13 @@ A voice-first task manager and daily schedule planner built for Indian college a
 - **Code-Switched Academic Parsing:** Maps mixed regional phrasing (such as Tenglish and Hinglish) and study durations into structured tasks, reminders, and calendar blocks.
 - **Ambiguity & Noise Checks:** Flags low-confidence audio or vague timing (like *"tonight"* without an exact hour) so users can confirm or edit before saving.
 
-## Run Locally (No API Keys Required)
+## Quick Start with Docker (No API Keys Required)
+
+1. Start the application:
+   ```bash
+   docker compose up --build
+
+## Run Locally without Docker (No API Keys Required)
 
 **Prerequisites:** Node.js
 
